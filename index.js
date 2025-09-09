@@ -99,9 +99,9 @@ const displayTrees = (trees) => {
             <p class="text-sm text-gray-600">${tree.description}</p>
             <div class="flex justify-between mt-3 items-center">
                 <button class="bg-green-200 text-black rounded-xl px-3 py-1">${tree.category}</button>
-                <p class="price">৳500</p>
+                <p class="price">${tree.price}</p>
             </div>
-            <button onclick="cartclick('${tree.name}', 500)" 
+            <button onclick="cartclick('${tree.name}', ${tree.price})" 
                 class="text-white bg-[#15803D] w-full mt-5 mb-5 px-2 py-2 rounded-xl">
                 Add to Cart
             </button>
@@ -140,7 +140,7 @@ const displayTreeDetails = (tree) => {
              class="w-full h-48 object-cover rounded-lg mb-4">
         
         <p class="text-gray-600 mb-2"><b>Category:</b> ${tree.category}</p>
-        <p class="text-gray-600 mb-2"><b>Price:</b> ৳500</p>
+        <p class="text-gray-600 mb-2"><b>Price:</b> ${tree.price}</p>
         <p class="text-gray-600 mb-2"><b>Description:</b> ${tree.description}</p>
 
         <div class="modal-action">
@@ -188,7 +188,7 @@ const displaySpecificTrees = (trees) => {
             <p class="text-sm text-gray-600">${tree.description}</p>
             <div class="flex justify-between mt-3 items-center">
                 <button class="bg-green-200 text-black rounded-xl px-3 py-1">${tree.category}</button>
-                <p class="price">৳500</p>
+                <p class="price">${tree.price}</p>
             </div>
             <button onclick="cartclick('${tree.name}', 500)" 
                 class="btn-primary w-full bg-[#15803D] hover:bg-[#15803D90] text-white py-2 rounded mt-5 mb-5">
